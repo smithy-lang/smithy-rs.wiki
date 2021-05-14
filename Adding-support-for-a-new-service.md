@@ -4,7 +4,7 @@ Adding support for a new service is fairly straightforward. Most of the actual w
   
     Currently, service models are stored in [aws/sdk/models](https://github.com/awslabs/smithy-rs/tree/main/aws/sdk/models). You will need to download the model for the service you want and copy it into that folder. The easiest place to find up to date models is the [Go SDK](https://github.com/aws/aws-sdk-go-v2/tree/main/codegen/sdk-codegen/aws-models)
 
-2. Regenerate the SDK: `./gradlew :aws:sdk:cargoCheck` If the SDK does not compile, you found a bug! Thank you! Please file an [issue](https://github.com/awslabs/smithy-rs/issues).
+2. Regenerate the SDK: `./gradlew :aws:sdk:cargoCheck` If the SDK does not compile or code generation crashes, you found a bug! Thank you! Please file an [issue](https://github.com/awslabs/smithy-rs/issues).
  
 3. Write a new example:
    
