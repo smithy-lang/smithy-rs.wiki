@@ -2,7 +2,7 @@
 
 The smithy-rs Rust SDK is making its **legacy client stack** (the hyper-0.14 /
 http-0.2 HTTP client and the pre-`v2026_01_12` `BehaviorVersion`s) **opt-in**
-instead of on-by-default.
+instead of on-by-default. See https://github.com/awslabs/aws-sdk-rust/discussions/1257.
 
 Historically, taking a dependency on a generated client crate pulled in the legacy
 stack transitively through a default `rustls` feature — even if you never used it.
